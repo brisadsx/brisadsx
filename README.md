@@ -1,4 +1,4 @@
-Hi! I'm Brisa. Nice to meet you. I study Computer Engineering at UBA in Buenos Aires and work as a freelance Design Engineer. I've always loved diving deep into how things work, bringing together thoughtful design and code.
+Hi! I'm Brisa. Nice to meet you. I study Computer Engineering at UBA in Buenos Aires and work as a freelance Full Stack Developer. I've always loved diving deep into how things work, bringing together thoughtful design and code.
 
 I love talking about design, code, and creative side projects, if anything here catches your eye, come say hi.
 
